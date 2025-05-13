@@ -1,0 +1,4 @@
+
+
+class ErrorNoOpcionesVisualizacion(Exception):
+    pass
